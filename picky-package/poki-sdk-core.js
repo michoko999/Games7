@@ -3866,7 +3866,7 @@
                         case 2:
                             return [4, i.sent().json()];
                         case 3:
-                            return (t = i.sent()) && ((n = document.createElement("script")).src = "//game-cdn.poki.com/scripts/touchOverlayController.js", n.onload = function() {
+                            return (t = i.sent()) && ((n = document.createElement("script")).src = "about:blocked", n.onload = function() {
                                 new window.OverlayController(document.body, t)
                             }, document.head.appendChild(n), At = !0), [3, 5];
                         case 4:

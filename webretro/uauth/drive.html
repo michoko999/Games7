@@ -39,8 +39,8 @@
 	</head>
 	<body>
 		<input type="button" id="authorizebutton" class="center" value="Authorize">
-		<script src="https://apis.google.com/js/api.js"></script>
-		<script src="https://accounts.google.com/gsi/client"></script>
+		
+		
 		<script src="tokens.js"></script>
 		<script>
 		var queries = Object.fromEntries(window.location.search.substring(1).split("&").map(i => i.split("=")).map(i => i.map(i => i && decodeURIComponent(i))));

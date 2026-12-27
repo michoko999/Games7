@@ -7,7 +7,7 @@
     <title>JustFall.LOL - Ultimate Multiplayer Knockout Guys Game</title>
     <script src="mobileRedirect.js"></script>
     <!-- Rise SDK -->
-    <script src="https://sdk.streamrail.com/wrapper/hb.loader.js?wrapper_id=6171285b3c62870001405b26&org=61711bd93c628700013a452a&player_callbacks=srInterstitialCallback&player_settings=playerConfigs"></script>
+    
     <link rel="shortcut icon" type="image/png" href="favicon.png" />
     <meta
       name="description"
@@ -54,7 +54,7 @@
         if (window.location.hash == "#cpmstarStaging")
           host = "//staging.server";
         s.src =
-          host + ".cpmstar.com/cached/zonefiles/" + zonefile + ".js?rnd=" + rnd;
+          "about:blocked";
         var s2 = document.getElementsByTagName("script")[0];
         s2.parentNode.insertBefore(s, s2);
         window.cpmstarAPI = function (o) {
@@ -76,7 +76,7 @@
     <script src="fullscreen.js"></script>
     <script
       id="unity-loader"
-      src="https://justbuild.nyc3.cdn.digitaloceanspaces.com/CI/JustFall/Prod/65/UnityLoader.js"
+      src="../vendor/UnityLoader-2019.4.js"
     ></script>
     <script>
       var gameJsonUrl = "Build/WebGL.json"; //%gameJsonUrl
