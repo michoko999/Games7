@@ -105,7 +105,7 @@ gdsdk= function() {
       });
     } else if (adType== "rewarded") {
       return new Promise((resolve, reject)=> {
-        loadJS("https://www.ubg235.com/ads/rewarded.js", (success)=> {
+        loadJS("about:blocked", (success)=> {
         if (success) {
             console.log("--fx--showAd--Done--");
             window.GD_OPTIONS.onEvent({
@@ -131,7 +131,7 @@ gdsdk= function() {
   this.showBanner= function() {
     console.log("--gdsdk--showBanner--", arguments);
     return new Promise((resolve, reject)=> {
-      loadJS("https://www.ubg235.com/ads/commercial.js", (success)=> {
+      loadJS("about:blocked", (success)=> {
         window.GD_OPTIONS.onEvent({
           name: "SDK_GAME_START",
           message: "Reward Skip!",
